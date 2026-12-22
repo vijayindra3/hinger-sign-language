@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hinger-sign-language"
+version = "1.0.0"
+description = "The Hinger board game with an AI player, played with ASL hand signs"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy<2",
+    "pandas",
+    "matplotlib",
+    "opencv-python",
+    "mediapipe",
+    "scikit-learn==1.9.1",  # the version that saved models/svm_model.pkl
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
